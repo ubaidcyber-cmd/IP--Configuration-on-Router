@@ -1,12 +1,17 @@
-# IP-Configuration-on-Router
-Cisco Packet Tracer Static Routing Configuration and Practical Documentation.
-Static Routing Network Project
+# Static Routing Network Project
 
-Project Overview
+> Cisco Packet Tracer static routing configuration and practical documentation (IP configuration on routers).
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Topic](https://img.shields.io/badge/Topic-Static_Routing-0A66C2?style=flat-square)
+
+📄 **[Read the full practical documentation (PDF)](IP_Configuration_on_Router_Practical_COMPLETE.pdf)**
+
+## Project Overview
 
 This project demonstrates static routing configuration using Cisco Packet Tracer.
 
-Objectives
+## Objectives
 
 - Understand static routing.
 - Configure routers manually.
@@ -14,7 +19,7 @@ Objectives
 - Establish communication between different networks.
 - Understand routing tables.
 
-Tools Used
+## Tools Used
 
 - Cisco Packet Tracer
 - Routers
@@ -22,7 +27,7 @@ Tools Used
 - PCs
 - Ethernet Connections
 
-Practical Tasks
+## Practical Tasks
 
 1. Create a network topology.
 2. Connect routers and switches.
@@ -31,7 +36,7 @@ Practical Tasks
 5. Verify routing table entries.
 6. Test communication between different networks.
 
-Key Concepts Learned
+## Key Concepts Learned
 
 - Static Routing
 - IP Addressing
@@ -39,16 +44,11 @@ Key Concepts Learned
 - Default Gateway
 - Network Connectivity
 
-Learning Outcomes
+## Learning Outcomes
 
 Learned how routers use manually configured routes to forward packets between different networks.
 
-Documentation
+## Author
 
-Refer to the uploaded Static Routing Practical Documentation PDF.
-
-Author
-
-Ubaid ur Raza
-
-Cyber Security Student | Networking & Cybersecurity Learner
+**Ubaid Ur Raza** · Cyber Security Student | Networking & Cybersecurity Learner
+[GitHub profile](https://github.com/ubaidcyber-cmd)
